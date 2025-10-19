@@ -1,0 +1,16 @@
+*~
+.*~
+
+*.pyc
+
+temp/
+venv/
+
+*.xlsx
+*.xls
+
+*.html
+*.txt
+*.rom
+*.bin
+*.asm
